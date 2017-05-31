@@ -1,0 +1,1 @@
+![Child Fragment of App](https://cloud.githubusercontent.com/assets/23631671/26630744/b64ce6f8-4625-11e7-997c-9e12d5c95362.png)
